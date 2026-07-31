@@ -38,7 +38,7 @@ export default function Home() {
       <About />
       {/* <Worlds /> */}
       <GalleryPreview />
-      <Partners />
+      {/* <Partners /> */}
       <ContactCTA />
     </>
   );

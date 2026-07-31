@@ -61,9 +61,9 @@ export default function Collab() {
                       className="transition-transform duration-300 group-hover:translate-x-1"
                     />
                   </Button>
-                  <Button to="/collab#packages" variant="ghost">
+                  {/* <Button to="/collab#packages" variant="ghost">
                     See packages
-                  </Button>
+                  </Button> */}
                 </div>
               </Reveal>
             </div>

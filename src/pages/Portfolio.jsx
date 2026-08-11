@@ -26,11 +26,14 @@ export default function Portfolio() {
     [filter],
   );
 
-  // Only offer filters that actually match something.
+  // Only offer filters that actually match something — except categories
+  // we're actively shooting for and want visible ahead of the first upload.
+  const ALWAYS_VISIBLE = new Set(["All", "Swimwear"]);
   const available = useMemo(
     () =>
       categories.filter(
-        (c) => c === "All" || gallery.some((item) => item.category === c),
+        (c) =>
+          ALWAYS_VISIBLE.has(c) || gallery.some((item) => item.category === c),
       ),
     [],
   );

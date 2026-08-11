@@ -18,8 +18,8 @@ tiles instead.
 | `party-night.jpg`                 | Lifestyle | Party night      |
 
 - The leading number is optional and only controls order.
-- Valid categories: `fashion`, `beauty`, `lifestyle`, `travel`, `fitness`
-  (anything else falls back to Lifestyle). Edit the list in
+- Valid categories: `fashion`, `beauty`, `swimwear`, `lifestyle`, `travel`,
+  `fitness` (anything else falls back to Lifestyle). Edit the list in
   [`src/data/site.js`](../../data/site.js) to change them.
 - Supported formats: `.jpg` `.jpeg` `.png` `.webp` `.avif`
 

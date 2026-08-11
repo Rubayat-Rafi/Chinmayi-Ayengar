@@ -236,6 +236,7 @@ export const categories = [
   "All",
   "Fashion",
   "Beauty",
+  "Swimwear",
   "Lifestyle",
   "Travel",
   "Fitness",
